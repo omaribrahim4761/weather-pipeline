@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Database file (too large, regenerates on first run)
+db/weather.db
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# VS Code settings
+.vscode/
